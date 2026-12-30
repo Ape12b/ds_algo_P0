@@ -1,0 +1,12 @@
+# Local exercise inputs: do not commit new telephone-log datasets.
+calls.csv
+texts.csv
+
+# Python and environment artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+.DS_Store
